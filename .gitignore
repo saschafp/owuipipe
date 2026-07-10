@@ -1,0 +1,14 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Build artifacts
+*.egg-info/
+
+# Local configuration
+.env
+
+# OS/editor files
+.DS_Store
+.vscode/
